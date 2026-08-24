@@ -26,9 +26,9 @@ export function BrandMark({
         width={siteConfig.logo.width}
         height={siteConfig.logo.height}
         priority={priority}
-        sizes="180px"
+        unoptimized
         className={cn(
-          "h-10 w-auto max-w-[10.5rem] object-contain object-left sm:h-11 sm:max-w-[12rem]",
+          "h-14 w-[7.75rem] object-cover object-center sm:h-16 sm:w-[8.7rem]",
           tone === "dark" && "brightness-0 invert",
         )}
       />
