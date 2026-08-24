@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --bone: #f6f1ea;
+  --ink: #191716;
+  --aubergine: #422d3d;
+  --clay: #a96f62;
+  --oat: #ded2c5;
+  --sage: #919887;
+  --ivory: #fffcf8;
+}
+
+@theme inline {
+  --color-bone: var(--bone);
+  --color-ink: var(--ink);
+  --color-aubergine: var(--aubergine);
+  --color-clay: var(--clay);
+  --color-oat: var(--oat);
+  --color-sage: var(--sage);
+  --color-ivory: var(--ivory);
+
+  --color-background: var(--bone);
+  --color-foreground: var(--ink);
+  --color-brand: var(--aubergine);
+  --color-accent: var(--clay);
+  --color-support: var(--sage);
+  --color-surface: var(--oat);
+  --color-border: var(--oat);
+  --color-inverse: var(--ivory);
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, "Times New Roman",
+    serif;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --text-hero: clamp(2.125rem, 1.35rem + 2.6vw, 3.5rem);
+  --text-hero--line-height: 1.12;
+  --text-hero--letter-spacing: -0.035em;
+
+  --text-display: clamp(1.85rem, 1.2rem + 1.6vw, 2.75rem);
+  --text-display--line-height: 1.15;
+  --text-display--letter-spacing: -0.03em;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bone);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+::selection {
+  background: var(--aubergine);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--aubergine);
+  outline-offset: 3px;
+}
+
+.bg-aubergine :focus-visible,
+.bg-ink :focus-visible {
+  outline-color: var(--ivory);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
