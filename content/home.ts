@@ -7,7 +7,6 @@ import type { FeatureKey } from "@/content/site-config";
  * TODO: Final Jenee biography
  * TODO: Final credentials / training list
  * TODO: Final care-philosophy supporting language
- * TODO: Service pricing and detailed offering descriptions
  */
 export const homeContent = {
   hero: {

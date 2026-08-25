@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { PlaceholderPage } from "@/components/layout/PlaceholderPage";
+import { CarePage } from "@/components/care/CarePage";
+import { careContent } from "@/content/care";
 
 export const metadata: Metadata = {
-  title: "Prenatal & Postpartum Care",
+  title: careContent.meta.title,
+  description: careContent.meta.description,
 };
 
-export default function PrenatalPostpartumPage() {
-  return <PlaceholderPage title="Prenatal & Postpartum Care" />;
+export default function Page() {
+  return <CarePage />;
 }
