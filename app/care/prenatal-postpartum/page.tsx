@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
-import { PlaceholderPage } from "@/components/layout/PlaceholderPage";
+import { PrenatalPage } from "@/components/care/prenatal/PrenatalPage";
+import { prenatalPostpartumContent } from "@/content/prenatal-postpartum";
 
 export const metadata: Metadata = {
-  title: "Prenatal & Postpartum Care",
+  title: prenatalPostpartumContent.meta.title,
+  description: prenatalPostpartumContent.meta.description,
+  openGraph: {
+    title: prenatalPostpartumContent.meta.title,
+    description: prenatalPostpartumContent.meta.description,
+  },
 };
 
-export default function PrenatalPostpartumPage() {
-  return <PlaceholderPage title="Prenatal & Postpartum Care" />;
+export default function Page() {
+  return <PrenatalPage />;
 }

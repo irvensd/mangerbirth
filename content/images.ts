@@ -43,4 +43,22 @@ export const siteImages = {
     src: "/images/education.png",
     alt: "Two people in conversation over notes at a table.",
   },
+  /**
+   * Education-page hero. Distinct from prenatal/postpartum maternal imagery.
+   * TODO: Replace with commissioned photography of an expecting couple
+   * preparing together, or of Jenee teaching, when available.
+   */
+  educationHero: {
+    src: "/images/education.png",
+    alt: "Two people in conversation over notes at a table.",
+  },
+  /**
+   * Coaching section. Personal, conversational context — not a course UI.
+   * TODO: Replace with commissioned consultation-style photography.
+   * Do not use a stock portrait as a stand-in for Jenee.
+   */
+  educationCoaching: {
+    src: "/images/hero-portrait.png",
+    alt: "A pregnant person standing in natural window light.",
+  },
 } as const;

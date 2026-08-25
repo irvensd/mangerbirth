@@ -19,6 +19,11 @@ export const primaryCta: NavItem = {
   href: "/book",
 };
 
+export const coachingCta: NavItem = {
+  label: "Book 1:1 Coaching",
+  href: "/book",
+};
+
 export const footerNav: NavItem[] = [
   ...primaryNav,
   { label: "Nurture Shop", href: "/nurture", feature: "nurtureShop" },

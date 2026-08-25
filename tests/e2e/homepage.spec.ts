@@ -18,4 +18,7 @@ test("homepage loads and exposes the primary booking CTA", async ({ page }) => {
       name: "About",
     }),
   ).toHaveAttribute("href", "/about");
+  await expect(
+    page.getByRole("link", { name: "Explore education" }),
+  ).toHaveAttribute("href", "/care/childbirth-education");
 });

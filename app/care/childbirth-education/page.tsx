@@ -1,10 +1,18 @@
 import type { Metadata } from "next";
-import { PlaceholderPage } from "@/components/layout/PlaceholderPage";
+import { EducationPage } from "@/components/care/education/EducationPage";
+import { childbirthEducationContent } from "@/content/childbirth-education";
 
 export const metadata: Metadata = {
-  title: "Childbirth Education",
+  title: {
+    absolute: childbirthEducationContent.meta.title,
+  },
+  description: childbirthEducationContent.meta.description,
+  openGraph: {
+    title: childbirthEducationContent.meta.title,
+    description: childbirthEducationContent.meta.description,
+  },
 };
 
-export default function ChildbirthEducationPage() {
-  return <PlaceholderPage title="Childbirth Education" />;
+export default function Page() {
+  return <EducationPage />;
 }
